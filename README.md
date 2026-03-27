@@ -28,7 +28,7 @@ SeaweedFS es un sistema de almacenamiento distribuido de objetos, compatible con
 
 ```bash
 # Descargar el script
-curl -O https://raw.githubusercontent.com/Ltomxd/seaweedfs-production-setup/main/scripts/setup-seaweedfs.sh
+curl -O https://raw.githubusercontent.com/Ltomxd/seaweedfs-setup/main/scripts/setup-seaweedfs.sh
 
 # Dar permisos y ejecutar
 chmod +x setup-seaweedfs.sh
