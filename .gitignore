@@ -1,0 +1,13 @@
+# Credenciales — NUNCA subir al repo
+CREDENCIALES.txt
+s3.json
+.env
+*.env
+
+# Datos de SeaweedFS
+data/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
